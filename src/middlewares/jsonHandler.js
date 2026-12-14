@@ -12,4 +12,4 @@ export async function jsonHandler(request, response) {
     };
 
     response.setHeader("Content-Type", "application/json");
-}
+};
