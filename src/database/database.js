@@ -23,9 +23,15 @@ export class Database {
         if(Array.isArray(this.#database[table])) {
             this.#database[table].push(data);
         } else {
-            this.#database[table] = data;
+            this.#database[table] = [data];
         };
 
         this.#persist();
+    };
+
+    select(table) {
+        let data = this.#database[table] ?? [];
+
+        return data;
     };
 };
